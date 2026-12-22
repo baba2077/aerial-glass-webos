@@ -1,0 +1,30 @@
+# Build artifacts & packages
+build/
+*.ipk
+*.ipk.sha256
+*.o
+*.dSYM/
+
+# Large local 4K source masters (runtime 1080p 4:4:4 assets live in assets/)
+assets_4k_masters/
+
+# Local private deployment & backup scripts (use scripts/deploy.sh instead)
+deploy-tv.sh
+revert-to-backup.sh
+revert-to-web.sh
+
+# Runtime logs, config & credentials
+*.log
+*.cfg
+*.key
+*.pem
+devmode_token
+ssap_client_key
+.env
+.env.*
+
+# macOS / editor noise
+.DS_Store
+._*
+.vscode/
+.idea/

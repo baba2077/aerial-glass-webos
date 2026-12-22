@@ -1,0 +1,26 @@
+{
+  "id": "com.aerialglass.home",
+  "version": "3.4.5",
+  "vendor": "Aerial Glass",
+  "type": "native",
+  "main": "aerialglass",
+  "title": "Aerial Glass",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "iconColor": "#0c121e",
+  "bgColor": "#06090f",
+  "splashBackground": "assets/ambient_splash.png",
+  "noSplashOnLaunch": false,
+  "spinnerOnLaunch": false,
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "handlesRelaunch": false,
+  "nativeLifeCycleInterfaceVersion": 2,
+  "requiredPermissions": [
+    "all",
+    "settings.query",
+    "systemconfig.query",
+    "application.launcher",
+    "physicaldevice.query"
+  ]
+}
