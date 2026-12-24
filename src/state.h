@@ -3,8 +3,8 @@
 
 #define AG_SCENE_COUNT 8
 #define AG_CORE_COUNT 5
-#define AG_CATALOG_COUNT 16
-#define AG_MAX_VAULT 17
+#define AG_CATALOG_COUNT 18
+#define AG_MAX_VAULT 18
 
 typedef struct {
     const char *bg;

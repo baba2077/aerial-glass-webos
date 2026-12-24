@@ -25,7 +25,9 @@ const AGCoreApp AG_CORE_APPS[AG_CORE_COUNT] = {
 };
 
 const AGCatalogApp AG_CATALOG[AG_CATALOG_COUNT] = {
-    { "hdmi2",     "HDMI 2",         "Input",      "H2",  0.11f, 0.39f, 0.86f, { "com.webos.app.hdmi2" }, 1 },
+    { "stremio_official", "Stremio",        "Official",   "ST",  0.48f, 0.34f, 0.96f, { "io.strem.tv", "com.stremio.app" }, 2 },
+    { "better_stremio",   "Better Stremio", "Streaming",  "BS",  0.48f, 0.34f, 0.96f, { "io.github.betterstremio.origin" }, 1 },
+    { "hdmi2",          "HDMI 2",         "Input",      "H2",  0.11f, 0.39f, 0.86f, { "com.webos.app.hdmi2" }, 1 },
     { "hdmi3",     "HDMI 3",         "Input",      "H3",  0.11f, 0.39f, 0.86f, { "com.webos.app.hdmi3" }, 1 },
     { "hdmi4",     "HDMI 4",         "Input",      "H4",  0.11f, 0.39f, 0.86f, { "com.webos.app.hdmi4" }, 1 },
     { "lg_store",  "LG Store",       "Apps",       "LG",  0.65f, 0.00f, 0.20f, { "com.webos.app.discovery" }, 1 },
