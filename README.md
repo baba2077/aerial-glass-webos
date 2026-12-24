@@ -88,12 +88,12 @@ Measured live on an **LG 65QNED80TUC** (`1920×1080 @ 60 Hz`, Imagination **Powe
 ### Option A — Sideload Prebuilt `.ipk` (Recommended)
 
 1. Install **Developer Mode** from the LG Content Store, sign in, and turn **Dev Mode Status** + **Key Server** ON.
-2. Download `com.aerialglass.home_3.4.5_arm.ipk` (and optional `.sha256`) from [**Releases**](https://github.com/baba2077/aerial-glass-webos/releases/latest).
+2. Download `com.aerialglass.home_3.4.7_arm.ipk` (and optional `.sha256`) from [**Releases**](https://github.com/baba2077/aerial-glass-webos/releases/latest).
 3. Install using either:
    - **[webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop)** → *Apps* → *Install* → pick the `.ipk`, **or**
    - **LG webOS CLI (`ares-install`)**:
      ```bash
-     ares-install --device <your-tv-name> com.aerialglass.home_3.4.5_arm.ipk
+     ares-install --device <your-tv-name> com.aerialglass.home_3.4.7_arm.ipk
      ```
 
 ### Option B — Build from Source
@@ -118,6 +118,23 @@ Requires the [`webosbrew/native-toolchain`](https://github.com/webosbrew/native-
 make ipk
 TV_IP=192.168.1.50 TV_KEY=~/.ssh/webos_dev_key ./scripts/deploy.sh --launch
 ```
+
+### Optional Companion Scripts (`scripts/companion/`)
+
+Optional macOS automation helpers (configured via environment variables — no hardcoded IPs or paths):
+
+- **`ssap-watcher.py`** — Watches LG SSAP over TLS and launches Aerial Glass on TV power-on (while preserving HDMI/CEC wakes such as PS5):
+  ```bash
+  TV_IP=192.168.1.50 python3 scripts/companion/ssap-watcher.py
+  ```
+- **`auto-update-apps.py`** — Checks GitHub releases (and optional manifests) for sideloaded webOS apps and installs updates when idle (`STREMIO_GITHUB_LATEST_URL` overrides the default Stremio Origin repo):
+  ```bash
+  TV_IP=192.168.1.50 python3 scripts/companion/auto-update-apps.py --dry-run
+  ```
+- **`renew-devmode.sh`** — Renews LG Developer Mode session token stored in `~/.config/lg-aerial-glass/devmode_token` (`TV_DEVICE` defaults to `lgtv`):
+  ```bash
+  TV_DEVICE=lgtv ./scripts/companion/renew-devmode.sh
+  ```
 
 ---
 

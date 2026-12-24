@@ -8,7 +8,8 @@ build/
 # Large local 4K source masters (runtime 1080p 4:4:4 assets live in assets/)
 assets_4k_masters/
 
-# Local private deployment & backup scripts (use scripts/deploy.sh instead)
+# Local private deployment, backups & legacy web launcher
+local/
 deploy-tv.sh
 revert-to-backup.sh
 revert-to-web.sh
